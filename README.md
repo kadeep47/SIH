@@ -1,6 +1,6 @@
 # Smart India Hackathon (SIH 2023)
 
-*Last updated: 2026-12-16*
+*Last updated: 2026-12-29*
 
 Project repository from **Smart India Hackathon (SIH) 2023** at **IIITDM Kurnool** (Oct 2023).
 
@@ -23,7 +23,7 @@ We participated across two collaborating friend groups:
 | **Sameer Tripathi** | [LinkedIn](https://www.linkedin.com/in/sameertrip123/) ✅ (2026-12-02) |
 | **Jayesh Sharma** | [LinkedIn](https://www.linkedin.com/in/jaysharma212/) ✅ (2026-12-02) |
 | **Abhineeth Babu** | [LinkedIn](https://www.linkedin.com/in/abhineethbabu/) ✅ (2026-12-02) |
-| **Satakshi Sinha** | [LinkedIn](https://www.linkedin.com/in/satakshi01/) ✅ (2026-12-16, Gmail LinkedIn thread) |
+| **Satakshi Sinha** | [LinkedIn](https://www.linkedin.com/in/satakshi01/) ✅ (2026-12-16) |
 
 ## Faculty Mentor
 
