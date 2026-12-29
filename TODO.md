@@ -33,7 +33,11 @@ _No feature entries yet._
 Implementation work: building, fixing, cleaning up and improving what exists.
 One entry per piece of work, each with why, when and timeline as above.
 
-- [ ] **Codebase cleanup, tech-debt removal and optimisation** — clean up this
+_No open implementation entries._
+
+## Completed
+
+- [x] **Codebase cleanup, tech-debt removal and optimisation** (done: 2026-12-29) — clean up this
   codebase end to end: remove dead code, duplication and accumulated technical
   debt from past iterations; check that everything still works and is aligned
   (build, tests, lint, docs vs behaviour); optimise for better and faster
@@ -46,3 +50,8 @@ One entry per piece of work, each with why, when and timeline as above.
     agent next picks this repo up — whichever comes first.
   - **Timeline:** one focused pass; small repos in a single sitting, larger
     ones split into reviewed commits on the same branch.
+  - **What was changed & verified (2026-12-29):**
+    - Audited all tracked files (`AGENTS.md`, `CHANGELOG.md`, `README.md`, `TODO.md`) and git history. Verified the repo is documentation-only (no application code, dependencies, build, lint, or test suite); the 2023-10-17 `test connection remix` commits are empty and left untouched.
+    - Added `.gitignore`, `CLAUDE.md`, `GEMINI.md`, `docs/decisions.md`, `docs/prompts/README.md`, and `docs/prompts/2026-12-29_codebase-cleanup-tech-debt.md`. Omitted `.env.example` because no runtime code or env vars exist.
+    - Tightened `README.md` (removed private source note `Gmail LinkedIn thread`, updated date to `2026-12-29`), updated `AGENTS.md` (noted docs-only status and tracking paths), and updated `CHANGELOG.md`.
+    - Verified `check-branch-name.sh`, `check-large-files.sh`, and `check-tracking.sh origin/main` all pass.
